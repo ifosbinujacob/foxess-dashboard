@@ -2,12 +2,6 @@
   "weather_calibration": {
     "history": [
       {
-        "date": "2026-10-27",
-        "model_pred_kwh": 64.3,
-        "actual_kwh": 56.2,
-        "factor": 0.874
-      },
-      {
         "date": "2026-10-28",
         "model_pred_kwh": 77.4,
         "actual_kwh": 72.4,
@@ -180,19 +174,19 @@
         "model_pred_kwh": 64.4,
         "actual_kwh": 34.4,
         "factor": 0.534
+      },
+      {
+        "date": "2026-12-08",
+        "model_pred_kwh": 94.5,
+        "actual_kwh": 82.2,
+        "factor": 0.87
       }
     ],
     "rolling_factor": 0.7
   },
-  "today_icon_pred_kwh": 94.5,
+  "today_icon_pred_kwh": 92.9,
   "overnight": {
     "history": [
-      {
-        "date": "2026-10-22",
-        "month": 10,
-        "consumption_kwh": 2.2,
-        "grid_used_kwh": 0.0
-      },
       {
         "date": "2026-10-22",
         "month": 10,
@@ -726,21 +720,20 @@
         "month": 12,
         "consumption_kwh": 3.1,
         "grid_used_kwh": 0.1
+      },
+      {
+        "date": "2026-12-07",
+        "month": 12,
+        "consumption_kwh": 3.6,
+        "grid_used_kwh": 0.1
       }
     ],
     "safety_margin_kwh": 1.5
   },
   "financials": {
-    "total_earned": 274.26,
-    "total_grid_cost": 43.2,
+    "total_earned": 273.91,
+    "total_grid_cost": 45.69,
     "history": [
-      {
-        "date": "2026-11-06",
-        "earn": 8.02,
-        "cost": 0.0,
-        "gen_kwh": 74.33,
-        "feedin_kwh": 17.83
-      },
       {
         "date": "2026-11-06",
         "earn": 8.02,
@@ -1153,8 +1146,15 @@
         "cost": 2.49,
         "gen_kwh": 42.08,
         "feedin_kwh": 17.04
+      },
+      {
+        "date": "2026-12-07",
+        "earn": 7.67,
+        "cost": 2.49,
+        "gen_kwh": 42.08,
+        "feedin_kwh": 17.04
       }
     ]
   },
-  "recommended_reserve_kwh": 8.7
+  "recommended_reserve_kwh": 8.4
 }
