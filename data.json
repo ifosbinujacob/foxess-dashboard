@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-28T10:30:50.505855+11:00",
+  "generated_at": "2026-12-29T01:57:40.278478+11:00",
   "run_type": "morning",
   "soc": {
-    "pct": 41.0,
-    "kwh": 17.2,
+    "pct": 13.0,
+    "kwh": 5.5,
     "source": "live",
-    "live_pv_kw": 7.36,
-    "live_load_kw": 0.47,
-    "live_bat_kw": 6.95
+    "live_pv_kw": 0.0,
+    "live_load_kw": 0.34,
+    "live_bat_kw": -0.41
   },
   "export": {
-    "headroom_kwh": 8.0,
+    "headroom_kwh": 0,
     "reserve_kwh": 9.2,
-    "est_export_kwh": 8.0,
-    "est_earn": 3.6,
-    "fdpwr_w": 4000,
-    "bat_after_pct": 21.9,
-    "bat_after_kwh": 9.2,
-    "pv_bonus_kwh": 7.93,
-    "upside_earn": 7.17
+    "est_export_kwh": 0.0,
+    "est_earn": 0.0,
+    "fdpwr_w": 0,
+    "bat_after_pct": 13.1,
+    "bat_after_kwh": 5.5,
+    "pv_bonus_kwh": 7.46,
+    "upside_earn": 3.36
   },
   "yesterday": {
-    "date": "2026-12-27",
-    "gen_kwh": 73.8,
-    "load_kwh": 11.5,
-    "grid_kwh": 0.0,
-    "feedin_kwh": 17.95,
-    "earn": 8.08,
-    "cost": 0.0,
-    "net": 8.08,
-    "self_suff_pct": 100.0
+    "date": "2026-12-28",
+    "gen_kwh": 80.1,
+    "load_kwh": 26.3,
+    "grid_kwh": 0.3,
+    "feedin_kwh": 13.94,
+    "earn": 6.27,
+    "cost": 0.1,
+    "net": 6.17,
+    "self_suff_pct": 98.9
   },
   "today": {
-    "date": "2026-12-28",
-    "gen_kwh_so_far": 17.1
+    "date": "2026-12-29",
+    "gen_kwh_so_far": 0.0
   },
   "overnight": {
-    "load_kwh": 7.2,
-    "grid_kwh": 0.1,
-    "grid_free": true
+    "load_kwh": 5.5,
+    "grid_kwh": 0.3,
+    "grid_free": false
   },
   "calibration": {
     "factor": 0.778,
@@ -53,29 +53,15 @@
   },
   "forecast": [
     {
-      "date": "2026-12-29",
-      "label": "Tue 29 Dec",
-      "condition": "\ud83c\udf24 Mostly sunny",
-      "solar_kwh": 66.9,
-      "pv_window_kwh": 7.34,
-      "bat_earn_if_full": 9.0,
-      "max_earn_if_full": 9.0,
-      "cloud_pct": 31,
-      "rain_pct": 10,
-      "uv": 9.5,
-      "sunset": "20:09",
-      "source": "metno"
-    },
-    {
       "date": "2026-12-30",
       "label": "Wed 30 Dec",
       "condition": "\ud83c\udf24 Mostly sunny",
-      "solar_kwh": 66.5,
-      "pv_window_kwh": 7.43,
+      "solar_kwh": 67.1,
+      "pv_window_kwh": 7.3,
       "bat_earn_if_full": 9.0,
       "max_earn_if_full": 9.0,
-      "cloud_pct": 18,
-      "rain_pct": 16,
+      "cloud_pct": 16,
+      "rain_pct": 14,
       "uv": 9.45,
       "sunset": "20:09",
       "source": "metno"
@@ -84,13 +70,13 @@
       "date": "2026-12-31",
       "label": "Thu 31 Dec",
       "condition": "\u2601\ufe0f Overcast \ud83c\udf27",
-      "solar_kwh": 22.2,
-      "pv_window_kwh": 2.04,
+      "solar_kwh": 30.2,
+      "pv_window_kwh": 2.06,
       "bat_earn_if_full": 9.0,
       "max_earn_if_full": 9.0,
-      "cloud_pct": 95,
-      "rain_pct": 100,
-      "uv": 7.8,
+      "cloud_pct": 97,
+      "rain_pct": 96,
+      "uv": 4.8,
       "sunset": "20:10",
       "source": "metno"
     },
@@ -98,41 +84,41 @@
       "date": "2027-01-01",
       "label": "Fri 1 Jan",
       "condition": "\ud83c\udf24 Mostly sunny",
-      "solar_kwh": 62.7,
-      "pv_window_kwh": 7.89,
+      "solar_kwh": 67.5,
+      "pv_window_kwh": 8.42,
       "bat_earn_if_full": 9.0,
       "max_earn_if_full": 9.0,
-      "cloud_pct": 25,
-      "rain_pct": 39,
-      "uv": 8.0,
+      "cloud_pct": 27,
+      "rain_pct": 22,
+      "uv": 9.25,
       "sunset": "20:10",
       "source": "metno"
     },
     {
       "date": "2027-01-02",
       "label": "Sat 2 Jan",
-      "condition": "\ud83c\udf24 Mostly sunny",
-      "solar_kwh": 68.1,
-      "pv_window_kwh": 8.22,
+      "condition": "\u26c5 Partly cloudy",
+      "solar_kwh": 58.1,
+      "pv_window_kwh": 7.86,
       "bat_earn_if_full": 9.0,
       "max_earn_if_full": 9.0,
-      "cloud_pct": 19,
-      "rain_pct": 14,
-      "uv": 8.45,
+      "cloud_pct": 35,
+      "rain_pct": 23,
+      "uv": 8.65,
       "sunset": "20:10",
       "source": "metno"
     },
     {
       "date": "2027-01-03",
       "label": "Sun 3 Jan",
-      "condition": "\ud83c\udf24 Mostly sunny",
-      "solar_kwh": 65.1,
-      "pv_window_kwh": 6.96,
+      "condition": "\u2600\ufe0f Sunny",
+      "solar_kwh": 65.8,
+      "pv_window_kwh": 7.13,
       "bat_earn_if_full": 9.0,
       "max_earn_if_full": 9.0,
-      "cloud_pct": 18,
-      "rain_pct": 5,
-      "uv": 9.45,
+      "cloud_pct": 11,
+      "rain_pct": 39,
+      "uv": 9.3,
       "sunset": "20:10",
       "source": "metno"
     },
@@ -140,34 +126,40 @@
       "date": "2027-01-04",
       "label": "Mon 4 Jan",
       "condition": "\u2601\ufe0f Overcast",
-      "solar_kwh": 37.7,
-      "pv_window_kwh": 5.91,
+      "solar_kwh": 38.5,
+      "pv_window_kwh": 4.95,
       "bat_earn_if_full": 9.0,
       "max_earn_if_full": 9.0,
-      "cloud_pct": 90,
-      "rain_pct": 25,
-      "uv": 7.55,
+      "cloud_pct": 97,
+      "rain_pct": 51,
+      "uv": 9.35,
+      "sunset": "20:10",
+      "source": "metno"
+    },
+    {
+      "date": "2027-01-05",
+      "label": "Tue 5 Jan",
+      "condition": "\u2601\ufe0f Overcast",
+      "solar_kwh": 53.5,
+      "pv_window_kwh": 6.85,
+      "bat_earn_if_full": 9.0,
+      "max_earn_if_full": 9.0,
+      "cloud_pct": 81,
+      "rain_pct": 43,
+      "uv": 9.4,
       "sunset": "20:10",
       "source": "metno"
     }
   ],
   "financials": {
-    "total_earned": 431.91,
+    "total_earned": 429.98,
     "total_grid_cost": 66.11,
-    "net": 365.8,
+    "net": 363.87,
     "days": 60
   },
   "season": "Summer",
   "history": {
     "daily": [
-      {
-        "date": "2026-11-27",
-        "earn": 8.2,
-        "cost": 0.1,
-        "net": 8.1,
-        "gen_kwh": 60.2,
-        "feedin_kwh": 18.23
-      },
       {
         "date": "2026-11-27",
         "earn": 8.2,
@@ -639,33 +631,35 @@
         "net": 8.08,
         "gen_kwh": 73.8,
         "feedin_kwh": 17.95
+      },
+      {
+        "date": "2026-12-28",
+        "earn": 6.27,
+        "cost": 0.1,
+        "net": 6.17,
+        "gen_kwh": 80.1,
+        "feedin_kwh": 13.94
       }
     ],
     "monthly": [
       {
         "month": "2026-11",
-        "earn": 61.96,
-        "cost": 2.98,
-        "net": 58.98,
-        "gen_kwh": 506.2,
-        "days": 8
+        "earn": 53.76,
+        "cost": 2.88,
+        "net": 50.88,
+        "gen_kwh": 446.0,
+        "days": 7
       },
       {
         "month": "2026-12",
-        "earn": 369.95,
-        "cost": 63.13,
-        "net": 306.82,
-        "gen_kwh": 3252.8,
-        "days": 52
+        "earn": 376.22,
+        "cost": 63.23,
+        "net": 312.99,
+        "gen_kwh": 3332.9,
+        "days": 53
       }
     ],
     "overnight": [
-      {
-        "date": "2026-11-27",
-        "consumption_kwh": 2.6,
-        "grid_used_kwh": 0.0,
-        "grid_free": true
-      },
       {
         "date": "2026-11-27",
         "consumption_kwh": 4.1,
@@ -1019,6 +1013,12 @@
         "consumption_kwh": 7.2,
         "grid_used_kwh": 0.1,
         "grid_free": true
+      },
+      {
+        "date": "2026-12-28",
+        "consumption_kwh": 5.5,
+        "grid_used_kwh": 0.3,
+        "grid_free": false
       }
     ],
     "calibration": [
