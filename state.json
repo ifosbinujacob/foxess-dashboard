@@ -184,15 +184,9 @@
     ],
     "rolling_factor": 0.7
   },
-  "today_icon_pred_kwh": 33.0,
+  "today_icon_pred_kwh": 91.1,
   "overnight": {
     "history": [
-      {
-        "date": "2026-11-15",
-        "month": 11,
-        "consumption_kwh": 1.5,
-        "grid_used_kwh": 0.0
-      },
       {
         "date": "2026-11-15",
         "month": 11,
@@ -726,21 +720,20 @@
         "month": 12,
         "consumption_kwh": 3.2,
         "grid_used_kwh": 0.0
+      },
+      {
+        "date": "2026-12-31",
+        "month": 12,
+        "consumption_kwh": 0.9,
+        "grid_used_kwh": 0.0
       }
     ],
     "safety_margin_kwh": 1.5
   },
   "financials": {
-    "total_earned": 420.55,
-    "total_grid_cost": 64.55,
+    "total_earned": 420.74,
+    "total_grid_cost": 74.44,
     "history": [
-      {
-        "date": "2026-11-30",
-        "earn": 7.93,
-        "cost": 0.03,
-        "gen_kwh": 80.83,
-        "feedin_kwh": 17.63
-      },
       {
         "date": "2026-11-30",
         "earn": 7.93,
@@ -1153,8 +1146,15 @@
         "cost": 0.41,
         "gen_kwh": 71.02,
         "feedin_kwh": 14.2
+      },
+      {
+        "date": "2026-12-31",
+        "earn": 8.12,
+        "cost": 9.92,
+        "gen_kwh": 15.85,
+        "feedin_kwh": 18.05
       }
     ]
   },
-  "recommended_reserve_kwh": 9.5
+  "recommended_reserve_kwh": 10.8
 }
